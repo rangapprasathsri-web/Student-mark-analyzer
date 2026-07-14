@@ -1,0 +1,6 @@
+Name,Math,Science,English,Total,Average,Status
+Alice,85,90,88,263,87.66666666666667,Pass
+Bob,70,65,72,207,69.0,Pass
+Charlie,95,88,91,274,91.33333333333333,Pass
+David,60,55,58,173,57.666666666666664,Fail
+Eve,82,84,80,246,82.0,Pass
